@@ -15,7 +15,7 @@ Here is a quote from the [Official GitHub Repo](https://github.com/markqvist/LXM
 As far as hardware provisioning, something like a Raspberry Pi should more than suffice as a hardware platform, as Reticulum is designed for low bandwidth and high latency.
 
 ## Installation Overview
-First, this guide will walk you through the process of installing Alpine Linux. After Alpine Linux is installed and configured, there's a installation script that will handle the process of installing the lxmd daemon and a cron job to handle unattended system updates.
+First, this guide will walk you through the process of installing Alpine Linux. After Alpine Linux is installed and configured, there's a installation script that will handle the process of installing the lxmd daemon and a cronjob to handle unattended system updates.
 
 ## Installing Alpine Linux
 The guide for installing Alpine Linux can be found [here](https://github.com/danlbarron/alpine-install-guide)
