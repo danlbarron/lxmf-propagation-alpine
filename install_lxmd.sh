@@ -86,7 +86,7 @@ install_cronjob() {
 
   cat <<EOT >> $CRONJOB_PATH
 #!/bin/sh
-rc-service $LXM_DAEMON stop && pipx upgrade $PIPX_PACKAGE --global && rc-service $LXM_DAEMON start
+rc-service $LXM_DAEMON stop && pipx upgrade --global $PIPX_PACKAGE && rc-service $LXM_DAEMON start
 EOT
 
   chmod +x $CRONJOB_PATH
