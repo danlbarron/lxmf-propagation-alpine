@@ -1,4 +1,4 @@
-# LXMF Propagation Node - Alpine Linux Installation Guide
+# LXMF Propagation Node - Alpine Linux Guide
 This is a guide for installing a [LXMF Propagation Node](https://github.com/markqvist/LXMF#propagation-nodes) on Alpine Linux.
 
 This guide will:
