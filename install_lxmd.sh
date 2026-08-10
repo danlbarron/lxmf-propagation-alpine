@@ -5,7 +5,7 @@ COMMUNITY_REPO=https://dl-cdn.alpinelinux.org/alpine/latest-stable/community
 PIPX_PACKAGE=lxmf
 DAEMON=lxmd
 DAEMON_COMMAND=/usr/local/bin/lxmd
-DAEMON_COMMAND_ARGS=--service
+DAEMON_COMMAND_ARGS=--propagation-node --service
 DAEMON_USER=rnsuser
 CRONJOB_PATH=/etc/periodic/daily/upgrade_lxmd
 
